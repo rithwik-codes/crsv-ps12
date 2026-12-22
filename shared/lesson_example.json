@@ -1,0 +1,8 @@
+{
+  "topic_tags": ["distributive-property", "negative-sign"],
+  "rule_text": "Multiply the outside number, including its sign, by every term inside the brackets.",
+  "rule_from": "a*(b*x+c)",
+  "rule_to": "a*b*x + a*c",
+  "example": {"problem": "-2*(x-3)", "wrong": "-2*x-6", "correct": "-2*x+6"},
+  "source": {"agent": "A", "question_id": "q1"}
+}
