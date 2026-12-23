@@ -1,9 +1,9 @@
 import copy, json
 from pathlib import Path
 import pytest
-from verify import verify
+from app.verification.verify import verify
 
-GOOD = json.loads((Path(__file__).parent / "lesson_example.json").read_text())
+GOOD = json.loads((Path(__file__).resolve().parents[1] / "shared/lesson_example.json").read_text())
 
 
 def changed(path, value):
