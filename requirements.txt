@@ -1,2 +1,9 @@
-sympy
-pytest
+fastapi==0.141.1
+uvicorn
+psycopg[binary]==3.3.10
+pydantic>=2.10,<3
+sympy==1.14.0
+httpx>=0.28,<0.29
+google-genai==2.34.0
+python-dotenv
+pytest>=8,<10

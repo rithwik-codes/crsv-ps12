@@ -4,7 +4,7 @@ import json
 
 from dotenv import load_dotenv
 from google import genai
-from pydantic import BaseModel
+from pydantic import BaseModel, Field
 
 
 from pathlib import Path
@@ -17,6 +17,7 @@ MODEL = "gemini-3.5-flash-lite"
 class GradeResult(BaseModel):
     is_correct: bool
     correct_answer: str
+    score: int = Field(ge=0, le=2)
     explanation: str
     used_lesson_ids: list[str]
 
@@ -41,6 +42,9 @@ Verified lessons:
 Instructions:
 - Solve the algebra question independently.
 - Use verified lessons when they are relevant.
+- is_correct says only whether the final result is mathematically correct.
+- score is a mark from 0 to 2. Follow a teacher_rule if one is listed.
+  If none is listed, mark as you normally would.
 - Explain any mistake in simple terms.
 - Only report lesson IDs you actually used.
 - If no lesson was used, return an empty list.
