@@ -1,7 +1,0 @@
-# Optional only for the in-process FastAPI + disposable PostgreSQL test.
--r requirements.txt
-fastapi==0.141.1
-psycopg[binary]==3.3.10
-sympy==1.14.0
-pgserver==0.1.4
-httpx2==2.18.1  # FastAPI TestClient via Starlette

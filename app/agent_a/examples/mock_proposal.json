@@ -1,5 +1,0 @@
-{
-  "rule_from": "a*(b*x+c)",
-  "rule_to": "a*b*x + a*c",
-  "error_in": "constant"
-}
