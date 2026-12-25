@@ -1,8 +1,0 @@
-{
-  "question_id": "q1",
-  "problem": "-2*(x-3)",
-  "student_answer": "-2*x-6",
-  "original_grade": "correct",
-  "teacher_correction": "incorrect",
-  "corrected_answer": "-2*x+6"
-}
