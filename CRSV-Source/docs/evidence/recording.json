@@ -1,0 +1,271 @@
+{
+  "mode": "offline",
+  "display": "1280 \u00d7 600 CSS pixels at 1.5\u00d7",
+  "postgres": [
+    {
+      "stage": "agent_a_published",
+      "elapsed_seconds": 26.46,
+      "rows": [
+        {
+          "id": 1,
+          "status": "pending",
+          "origin": "offline",
+          "source": {
+            "agent": "A",
+            "question_id": "lesson-my11ibcd-1"
+          },
+          "verified_at": null,
+          "reject_reason": null
+        }
+      ],
+      "approved_lesson_ids": [],
+      "active_policies": [
+        1
+      ]
+    },
+    {
+      "stage": "sympy_verified",
+      "elapsed_seconds": 38.58,
+      "rows": [
+        {
+          "id": 1,
+          "status": "approved",
+          "origin": "offline",
+          "source": {
+            "agent": "A",
+            "question_id": "lesson-my11ibcd-1"
+          },
+          "verified_at": "2026-12-24 04:07:01.917587+00:00",
+          "reject_reason": null
+        }
+      ],
+      "approved_lesson_ids": [
+        1
+      ],
+      "active_policies": [
+        1
+      ]
+    },
+    {
+      "stage": "bad_rule_tested",
+      "elapsed_seconds": 48.14,
+      "rows": [
+        {
+          "id": 1,
+          "status": "approved",
+          "origin": "offline",
+          "source": {
+            "agent": "A",
+            "question_id": "lesson-my11ibcd-1"
+          },
+          "verified_at": "2026-12-24 04:07:01.917587+00:00",
+          "reject_reason": null
+        },
+        {
+          "id": 2,
+          "status": "rejected",
+          "origin": "manual",
+          "source": {
+            "agent": "review",
+            "question_id": "false-sign"
+          },
+          "verified_at": "2026-12-24 04:07:11.487677+00:00",
+          "reject_reason": "conflicts with lesson 1"
+        }
+      ],
+      "approved_lesson_ids": [
+        1
+      ],
+      "active_policies": [
+        1
+      ]
+    }
+  ],
+  "http": [
+    {
+      "path": "/policy",
+      "elapsed_seconds": 11.84,
+      "status": 201,
+      "result": {
+        "id": 1,
+        "status": "approved"
+      }
+    },
+    {
+      "path": "/learn",
+      "elapsed_seconds": 26.43,
+      "status": 200,
+      "result": {
+        "id": 1,
+        "status": "pending",
+        "receipt": {
+          "id": 1,
+          "status": "pending"
+        },
+        "origin": "offline",
+        "candidate": {
+          "topic_tags": [
+            "distributive-property",
+            "negative-sign"
+          ],
+          "rule_text": "Multiply the outside number, including its sign, by every term inside the brackets.",
+          "rule_from": "a*(b*x+c)",
+          "rule_to": "a*b*x + a*c",
+          "example": {
+            "problem": "-2*(x-3)",
+            "wrong": "-2*x-6",
+            "correct": "-2*x+6"
+          },
+          "source": {
+            "agent": "A",
+            "question_id": "lesson-my11ibcd-1"
+          }
+        }
+      }
+    },
+    {
+      "path": "/lessons/1/verify",
+      "elapsed_seconds": 38.5,
+      "status": 200,
+      "result": {
+        "id": 1,
+        "status": "approved",
+        "reject_reason": null
+      }
+    },
+    {
+      "path": "/lessons",
+      "elapsed_seconds": 48.05,
+      "status": 201,
+      "result": {
+        "id": 2,
+        "status": "pending"
+      }
+    },
+    {
+      "path": "/lessons/2/verify",
+      "elapsed_seconds": 48.07,
+      "status": 200,
+      "result": {
+        "id": 2,
+        "status": "rejected",
+        "reject_reason": "conflicts with lesson 1"
+      }
+    },
+    {
+      "path": "/grade",
+      "elapsed_seconds": 66.63,
+      "status": 200,
+      "result": {
+        "is_correct": false,
+        "correct_answer": "-6*x+15",
+        "score": 1,
+        "explanation": "Result 0/1. Both products 1/1. -3 \u00d7 2x = -6x and -3 \u00d7 -5 = 15.",
+        "used_lesson_ids": [],
+        "memory_enabled": false,
+        "retrieved_ids": [],
+        "latency_ms": 1.94
+      }
+    },
+    {
+      "path": "/grade",
+      "elapsed_seconds": 66.65,
+      "status": 200,
+      "result": {
+        "is_correct": false,
+        "correct_answer": "-6*x+15",
+        "score": 1,
+        "explanation": "Result 0/1. Both products 1/1. -3 \u00d7 2x = -6x and -3 \u00d7 -5 = 15.",
+        "used_lesson_ids": [
+          "L1",
+          "P1"
+        ],
+        "memory_enabled": true,
+        "retrieved_ids": [
+          "L1",
+          "P1"
+        ],
+        "latency_ms": 18.48
+      }
+    },
+    {
+      "path": "/join",
+      "elapsed_seconds": 82.75,
+      "status": 200,
+      "result": {
+        "agent": "C",
+        "question": "-9*(3*x-4)",
+        "prior_lookups": 0,
+        "seen_again": [],
+        "retrieved_ids": [
+          "L1",
+          "P1"
+        ],
+        "latency_ms": 24.79,
+        "memory": [
+          {
+            "id": "L1",
+            "rule_text": "Multiply the outside number, including its sign, by every term inside the brackets.",
+            "rule_from": "a*(b*x+c)",
+            "rule_to": "a*b*x + a*c",
+            "example": {
+              "wrong": "-2*x-6",
+              "correct": "-2*x+6",
+              "problem": "-2*(x-3)"
+            },
+            "confidence": 0.5,
+            "relevance": 2
+          },
+          {
+            "id": "P1",
+            "teacher_rule": "Give 1 point for the correct final result and 1 point, independently, for showing both distribution products."
+          }
+        ],
+        "feedback_received": 0
+      }
+    },
+    {
+      "path": "/evaluation/offline",
+      "elapsed_seconds": 94.88,
+      "status": 200,
+      "result": {
+        "finished_utc": "2026-12-24T04:07:58.306436+00:00",
+        "summary": {
+          "pairs": 36,
+          "attempted": 36,
+          "failed_pairs": 0,
+          "failed_ids": [],
+          "math_ok": {
+            "off": 36,
+            "on": 36,
+            "delta_pp": 0.0,
+            "improved": [],
+            "worse": [],
+            "tied": 36,
+            "both_wrong": []
+          },
+          "rubric_ok": {
+            "off": 36,
+            "on": 36,
+            "delta_pp": 0.0,
+            "improved": [],
+            "worse": [],
+            "tied": 36,
+            "both_wrong": []
+          },
+          "median_ms": {
+            "off": 0.05,
+            "on": 10.49
+          },
+          "lesson_retrievals_on": 36,
+          "lesson_citations_on": 36
+        }
+      }
+    }
+  ],
+  "capture": {
+    "elapsed": 120.19,
+    "frames": 2407
+  },
+  "note": "POST responses and independent read-only PostgreSQL observations from the offline recording. Request headers, Agent C session ID and the repeated evaluation rows are omitted. See offline.json for all trial rows."
+}

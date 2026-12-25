@@ -1,0 +1,10 @@
+OFFLINE · mock extraction and symbolic grading. No Gemini inference.
+PostgreSQL 16.2 on a new loopback cluster
+Applied app/verification/schema.sql
+Applied app/integration/policy.sql
+All 4 Agent B scenarios passed (mock store).
+........................................................................ [ 41%]
+........................................................................ [ 82%]
+...............................                                          [100%]
+175 passed in 5.81s
+Disposable PostgreSQL stopped.
