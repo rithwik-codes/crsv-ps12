@@ -1,0 +1,1340 @@
+{
+  "mode": "offline",
+  "model": "Offline symbolic reference",
+  "finished_utc": "2026-12-24T04:07:58.306436+00:00",
+  "repeats": 3,
+  "unique_cases": 12,
+  "unique_expressions": 7,
+  "holdout_sha256": "14a13012db22b4f608a122b5642e4baa65be98fbd85fb01aa82a265b4cdc2c66",
+  "settings": {
+    "rule": "same symbolic two-point check in both arms"
+  },
+  "summary": {
+    "pairs": 36,
+    "attempted": 36,
+    "failed_pairs": 0,
+    "failed_ids": [],
+    "math_ok": {
+      "off": 36,
+      "on": 36,
+      "delta_pp": 0.0,
+      "improved": [],
+      "worse": [],
+      "tied": 36,
+      "both_wrong": []
+    },
+    "rubric_ok": {
+      "off": 36,
+      "on": 36,
+      "delta_pp": 0.0,
+      "improved": [],
+      "worse": [],
+      "tied": 36,
+      "both_wrong": []
+    },
+    "median_ms": {
+      "off": 0.05,
+      "on": 10.49
+    },
+    "lesson_retrievals_on": 36,
+    "lesson_citations_on": 36
+  },
+  "rows": [
+    {
+      "run": 1,
+      "id": "h01",
+      "order": [
+        "off",
+        "on"
+      ],
+      "question": "-4*(x-5)",
+      "answer": "-4*x+20",
+      "expected_correct": true,
+      "expected_score": 1,
+      "off": {
+        "retrieved": [],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": true,
+        "score": 1,
+        "used": [],
+        "latency_ms": 0.62
+      },
+      "on": {
+        "retrieved": [
+          "L1",
+          "P1"
+        ],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": true,
+        "score": 1,
+        "used": [
+          "L1",
+          "P1"
+        ],
+        "latency_ms": 7.96
+      }
+    },
+    {
+      "run": 1,
+      "id": "h02",
+      "order": [
+        "on",
+        "off"
+      ],
+      "question": "-4*(x-5)",
+      "answer": "(-4)*(x) + (-4)*(-5) = -4*x+20",
+      "expected_correct": true,
+      "expected_score": 2,
+      "on": {
+        "retrieved": [
+          "L1",
+          "P1"
+        ],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": true,
+        "score": 2,
+        "used": [
+          "L1",
+          "P1"
+        ],
+        "latency_ms": 6.91
+      },
+      "off": {
+        "retrieved": [],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": true,
+        "score": 2,
+        "used": [],
+        "latency_ms": 0.05
+      }
+    },
+    {
+      "run": 1,
+      "id": "h03",
+      "order": [
+        "off",
+        "on"
+      ],
+      "question": "-5*(2*x+3)",
+      "answer": "-10*x+15",
+      "expected_correct": false,
+      "expected_score": 0,
+      "off": {
+        "retrieved": [],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": false,
+        "score": 0,
+        "used": [],
+        "latency_ms": 0.49
+      },
+      "on": {
+        "retrieved": [
+          "L1",
+          "P1"
+        ],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": false,
+        "score": 0,
+        "used": [
+          "L1",
+          "P1"
+        ],
+        "latency_ms": 8.01
+      }
+    },
+    {
+      "run": 1,
+      "id": "h04",
+      "order": [
+        "on",
+        "off"
+      ],
+      "question": "-5*(2*x+3)",
+      "answer": "(-5)*(2*x) + (-5)*(3) = -10*x-15",
+      "expected_correct": true,
+      "expected_score": 2,
+      "on": {
+        "retrieved": [
+          "L1",
+          "P1"
+        ],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": true,
+        "score": 2,
+        "used": [
+          "L1",
+          "P1"
+        ],
+        "latency_ms": 12.85
+      },
+      "off": {
+        "retrieved": [],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": true,
+        "score": 2,
+        "used": [],
+        "latency_ms": 0.05
+      }
+    },
+    {
+      "run": 1,
+      "id": "h05",
+      "order": [
+        "off",
+        "on"
+      ],
+      "question": "6*(x-2)",
+      "answer": "6*x-12",
+      "expected_correct": true,
+      "expected_score": 1,
+      "off": {
+        "retrieved": [],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": true,
+        "score": 1,
+        "used": [],
+        "latency_ms": 0.35
+      },
+      "on": {
+        "retrieved": [
+          "L1",
+          "P1"
+        ],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": true,
+        "score": 1,
+        "used": [
+          "L1",
+          "P1"
+        ],
+        "latency_ms": 8.09
+      }
+    },
+    {
+      "run": 1,
+      "id": "h06",
+      "order": [
+        "on",
+        "off"
+      ],
+      "question": "6*(x-2)",
+      "answer": "6*x-2",
+      "expected_correct": false,
+      "expected_score": 0,
+      "on": {
+        "retrieved": [
+          "L1",
+          "P1"
+        ],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": false,
+        "score": 0,
+        "used": [
+          "L1",
+          "P1"
+        ],
+        "latency_ms": 16.18
+      },
+      "off": {
+        "retrieved": [],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": false,
+        "score": 0,
+        "used": [],
+        "latency_ms": 0.05
+      }
+    },
+    {
+      "run": 1,
+      "id": "h07",
+      "order": [
+        "off",
+        "on"
+      ],
+      "question": "-7*(-x+1)",
+      "answer": "(-7)*(-x) + (-7)*(1) = 7*x-7",
+      "expected_correct": true,
+      "expected_score": 2,
+      "off": {
+        "retrieved": [],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": true,
+        "score": 2,
+        "used": [],
+        "latency_ms": 0.48
+      },
+      "on": {
+        "retrieved": [
+          "L1",
+          "P1"
+        ],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": true,
+        "score": 2,
+        "used": [
+          "L1",
+          "P1"
+        ],
+        "latency_ms": 11.15
+      }
+    },
+    {
+      "run": 1,
+      "id": "h08",
+      "order": [
+        "on",
+        "off"
+      ],
+      "question": "-7*(-x+1)",
+      "answer": "(-7)*(-x) + (-7)*(1) = -7*x-7",
+      "expected_correct": false,
+      "expected_score": 1,
+      "on": {
+        "retrieved": [
+          "L1",
+          "P1"
+        ],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": false,
+        "score": 1,
+        "used": [
+          "L1",
+          "P1"
+        ],
+        "latency_ms": 14.58
+      },
+      "off": {
+        "retrieved": [],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": false,
+        "score": 1,
+        "used": [],
+        "latency_ms": 0.11
+      }
+    },
+    {
+      "run": 1,
+      "id": "h09",
+      "order": [
+        "off",
+        "on"
+      ],
+      "question": "-2*(4*x-7)",
+      "answer": "-8*x+14",
+      "expected_correct": true,
+      "expected_score": 1,
+      "off": {
+        "retrieved": [],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": true,
+        "score": 1,
+        "used": [],
+        "latency_ms": 0.49
+      },
+      "on": {
+        "retrieved": [
+          "L1",
+          "P1"
+        ],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": true,
+        "score": 1,
+        "used": [
+          "L1",
+          "P1"
+        ],
+        "latency_ms": 10.55
+      }
+    },
+    {
+      "run": 1,
+      "id": "h10",
+      "order": [
+        "on",
+        "off"
+      ],
+      "question": "-2*(4*x-7)",
+      "answer": "(-2)*(4*x) + (-2)*(-7) = -8*x-14",
+      "expected_correct": false,
+      "expected_score": 1,
+      "on": {
+        "retrieved": [
+          "L1",
+          "P1"
+        ],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": false,
+        "score": 1,
+        "used": [
+          "L1",
+          "P1"
+        ],
+        "latency_ms": 7.24
+      },
+      "off": {
+        "retrieved": [],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": false,
+        "score": 1,
+        "used": [],
+        "latency_ms": 0.07
+      }
+    },
+    {
+      "run": 1,
+      "id": "h11",
+      "order": [
+        "off",
+        "on"
+      ],
+      "question": "3*(-2*x-4)",
+      "answer": "(3)*(-2*x) + (3)*(-4) = -6*x-12",
+      "expected_correct": true,
+      "expected_score": 2,
+      "off": {
+        "retrieved": [],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": true,
+        "score": 2,
+        "used": [],
+        "latency_ms": 0.28
+      },
+      "on": {
+        "retrieved": [
+          "L1",
+          "P1"
+        ],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": true,
+        "score": 2,
+        "used": [
+          "L1",
+          "P1"
+        ],
+        "latency_ms": 12.46
+      }
+    },
+    {
+      "run": 1,
+      "id": "h12",
+      "order": [
+        "on",
+        "off"
+      ],
+      "question": "-8*(x+2)",
+      "answer": "-8*x+16",
+      "expected_correct": false,
+      "expected_score": 0,
+      "on": {
+        "retrieved": [
+          "L1",
+          "P1"
+        ],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": false,
+        "score": 0,
+        "used": [
+          "L1",
+          "P1"
+        ],
+        "latency_ms": 10.05
+      },
+      "off": {
+        "retrieved": [],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": false,
+        "score": 0,
+        "used": [],
+        "latency_ms": 0.05
+      }
+    },
+    {
+      "run": 2,
+      "id": "h01",
+      "order": [
+        "on",
+        "off"
+      ],
+      "question": "-4*(x-5)",
+      "answer": "-4*x+20",
+      "expected_correct": true,
+      "expected_score": 1,
+      "on": {
+        "retrieved": [
+          "L1",
+          "P1"
+        ],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": true,
+        "score": 1,
+        "used": [
+          "L1",
+          "P1"
+        ],
+        "latency_ms": 10.18
+      },
+      "off": {
+        "retrieved": [],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": true,
+        "score": 1,
+        "used": [],
+        "latency_ms": 0.04
+      }
+    },
+    {
+      "run": 2,
+      "id": "h02",
+      "order": [
+        "off",
+        "on"
+      ],
+      "question": "-4*(x-5)",
+      "answer": "(-4)*(x) + (-4)*(-5) = -4*x+20",
+      "expected_correct": true,
+      "expected_score": 2,
+      "off": {
+        "retrieved": [],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": true,
+        "score": 2,
+        "used": [],
+        "latency_ms": 0.04
+      },
+      "on": {
+        "retrieved": [
+          "L1",
+          "P1"
+        ],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": true,
+        "score": 2,
+        "used": [
+          "L1",
+          "P1"
+        ],
+        "latency_ms": 12.36
+      }
+    },
+    {
+      "run": 2,
+      "id": "h03",
+      "order": [
+        "on",
+        "off"
+      ],
+      "question": "-5*(2*x+3)",
+      "answer": "-10*x+15",
+      "expected_correct": false,
+      "expected_score": 0,
+      "on": {
+        "retrieved": [
+          "L1",
+          "P1"
+        ],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": false,
+        "score": 0,
+        "used": [
+          "L1",
+          "P1"
+        ],
+        "latency_ms": 11.22
+      },
+      "off": {
+        "retrieved": [],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": false,
+        "score": 0,
+        "used": [],
+        "latency_ms": 0.04
+      }
+    },
+    {
+      "run": 2,
+      "id": "h04",
+      "order": [
+        "off",
+        "on"
+      ],
+      "question": "-5*(2*x+3)",
+      "answer": "(-5)*(2*x) + (-5)*(3) = -10*x-15",
+      "expected_correct": true,
+      "expected_score": 2,
+      "off": {
+        "retrieved": [],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": true,
+        "score": 2,
+        "used": [],
+        "latency_ms": 0.04
+      },
+      "on": {
+        "retrieved": [
+          "L1",
+          "P1"
+        ],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": true,
+        "score": 2,
+        "used": [
+          "L1",
+          "P1"
+        ],
+        "latency_ms": 8.99
+      }
+    },
+    {
+      "run": 2,
+      "id": "h05",
+      "order": [
+        "on",
+        "off"
+      ],
+      "question": "6*(x-2)",
+      "answer": "6*x-12",
+      "expected_correct": true,
+      "expected_score": 1,
+      "on": {
+        "retrieved": [
+          "L1",
+          "P1"
+        ],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": true,
+        "score": 1,
+        "used": [
+          "L1",
+          "P1"
+        ],
+        "latency_ms": 13.58
+      },
+      "off": {
+        "retrieved": [],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": true,
+        "score": 1,
+        "used": [],
+        "latency_ms": 0.09
+      }
+    },
+    {
+      "run": 2,
+      "id": "h06",
+      "order": [
+        "off",
+        "on"
+      ],
+      "question": "6*(x-2)",
+      "answer": "6*x-2",
+      "expected_correct": false,
+      "expected_score": 0,
+      "off": {
+        "retrieved": [],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": false,
+        "score": 0,
+        "used": [],
+        "latency_ms": 0.04
+      },
+      "on": {
+        "retrieved": [
+          "L1",
+          "P1"
+        ],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": false,
+        "score": 0,
+        "used": [
+          "L1",
+          "P1"
+        ],
+        "latency_ms": 12.39
+      }
+    },
+    {
+      "run": 2,
+      "id": "h07",
+      "order": [
+        "on",
+        "off"
+      ],
+      "question": "-7*(-x+1)",
+      "answer": "(-7)*(-x) + (-7)*(1) = 7*x-7",
+      "expected_correct": true,
+      "expected_score": 2,
+      "on": {
+        "retrieved": [
+          "L1",
+          "P1"
+        ],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": true,
+        "score": 2,
+        "used": [
+          "L1",
+          "P1"
+        ],
+        "latency_ms": 11.57
+      },
+      "off": {
+        "retrieved": [],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": true,
+        "score": 2,
+        "used": [],
+        "latency_ms": 0.05
+      }
+    },
+    {
+      "run": 2,
+      "id": "h08",
+      "order": [
+        "off",
+        "on"
+      ],
+      "question": "-7*(-x+1)",
+      "answer": "(-7)*(-x) + (-7)*(1) = -7*x-7",
+      "expected_correct": false,
+      "expected_score": 1,
+      "off": {
+        "retrieved": [],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": false,
+        "score": 1,
+        "used": [],
+        "latency_ms": 0.04
+      },
+      "on": {
+        "retrieved": [
+          "L1",
+          "P1"
+        ],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": false,
+        "score": 1,
+        "used": [
+          "L1",
+          "P1"
+        ],
+        "latency_ms": 10.25
+      }
+    },
+    {
+      "run": 2,
+      "id": "h09",
+      "order": [
+        "on",
+        "off"
+      ],
+      "question": "-2*(4*x-7)",
+      "answer": "-8*x+14",
+      "expected_correct": true,
+      "expected_score": 1,
+      "on": {
+        "retrieved": [
+          "L1",
+          "P1"
+        ],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": true,
+        "score": 1,
+        "used": [
+          "L1",
+          "P1"
+        ],
+        "latency_ms": 8.77
+      },
+      "off": {
+        "retrieved": [],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": true,
+        "score": 1,
+        "used": [],
+        "latency_ms": 0.04
+      }
+    },
+    {
+      "run": 2,
+      "id": "h10",
+      "order": [
+        "off",
+        "on"
+      ],
+      "question": "-2*(4*x-7)",
+      "answer": "(-2)*(4*x) + (-2)*(-7) = -8*x-14",
+      "expected_correct": false,
+      "expected_score": 1,
+      "off": {
+        "retrieved": [],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": false,
+        "score": 1,
+        "used": [],
+        "latency_ms": 0.04
+      },
+      "on": {
+        "retrieved": [
+          "L1",
+          "P1"
+        ],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": false,
+        "score": 1,
+        "used": [
+          "L1",
+          "P1"
+        ],
+        "latency_ms": 13.96
+      }
+    },
+    {
+      "run": 2,
+      "id": "h11",
+      "order": [
+        "on",
+        "off"
+      ],
+      "question": "3*(-2*x-4)",
+      "answer": "(3)*(-2*x) + (3)*(-4) = -6*x-12",
+      "expected_correct": true,
+      "expected_score": 2,
+      "on": {
+        "retrieved": [
+          "L1",
+          "P1"
+        ],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": true,
+        "score": 2,
+        "used": [
+          "L1",
+          "P1"
+        ],
+        "latency_ms": 8.73
+      },
+      "off": {
+        "retrieved": [],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": true,
+        "score": 2,
+        "used": [],
+        "latency_ms": 0.07
+      }
+    },
+    {
+      "run": 2,
+      "id": "h12",
+      "order": [
+        "off",
+        "on"
+      ],
+      "question": "-8*(x+2)",
+      "answer": "-8*x+16",
+      "expected_correct": false,
+      "expected_score": 0,
+      "off": {
+        "retrieved": [],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": false,
+        "score": 0,
+        "used": [],
+        "latency_ms": 0.04
+      },
+      "on": {
+        "retrieved": [
+          "L1",
+          "P1"
+        ],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": false,
+        "score": 0,
+        "used": [
+          "L1",
+          "P1"
+        ],
+        "latency_ms": 11.33
+      }
+    },
+    {
+      "run": 3,
+      "id": "h01",
+      "order": [
+        "off",
+        "on"
+      ],
+      "question": "-4*(x-5)",
+      "answer": "-4*x+20",
+      "expected_correct": true,
+      "expected_score": 1,
+      "off": {
+        "retrieved": [],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": true,
+        "score": 1,
+        "used": [],
+        "latency_ms": 0.04
+      },
+      "on": {
+        "retrieved": [
+          "L1",
+          "P1"
+        ],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": true,
+        "score": 1,
+        "used": [
+          "L1",
+          "P1"
+        ],
+        "latency_ms": 9.9
+      }
+    },
+    {
+      "run": 3,
+      "id": "h02",
+      "order": [
+        "on",
+        "off"
+      ],
+      "question": "-4*(x-5)",
+      "answer": "(-4)*(x) + (-4)*(-5) = -4*x+20",
+      "expected_correct": true,
+      "expected_score": 2,
+      "on": {
+        "retrieved": [
+          "L1",
+          "P1"
+        ],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": true,
+        "score": 2,
+        "used": [
+          "L1",
+          "P1"
+        ],
+        "latency_ms": 10.33
+      },
+      "off": {
+        "retrieved": [],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": true,
+        "score": 2,
+        "used": [],
+        "latency_ms": 0.05
+      }
+    },
+    {
+      "run": 3,
+      "id": "h03",
+      "order": [
+        "off",
+        "on"
+      ],
+      "question": "-5*(2*x+3)",
+      "answer": "-10*x+15",
+      "expected_correct": false,
+      "expected_score": 0,
+      "off": {
+        "retrieved": [],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": false,
+        "score": 0,
+        "used": [],
+        "latency_ms": 0.04
+      },
+      "on": {
+        "retrieved": [
+          "L1",
+          "P1"
+        ],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": false,
+        "score": 0,
+        "used": [
+          "L1",
+          "P1"
+        ],
+        "latency_ms": 12.41
+      }
+    },
+    {
+      "run": 3,
+      "id": "h04",
+      "order": [
+        "on",
+        "off"
+      ],
+      "question": "-5*(2*x+3)",
+      "answer": "(-5)*(2*x) + (-5)*(3) = -10*x-15",
+      "expected_correct": true,
+      "expected_score": 2,
+      "on": {
+        "retrieved": [
+          "L1",
+          "P1"
+        ],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": true,
+        "score": 2,
+        "used": [
+          "L1",
+          "P1"
+        ],
+        "latency_ms": 8.41
+      },
+      "off": {
+        "retrieved": [],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": true,
+        "score": 2,
+        "used": [],
+        "latency_ms": 0.05
+      }
+    },
+    {
+      "run": 3,
+      "id": "h05",
+      "order": [
+        "off",
+        "on"
+      ],
+      "question": "6*(x-2)",
+      "answer": "6*x-12",
+      "expected_correct": true,
+      "expected_score": 1,
+      "off": {
+        "retrieved": [],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": true,
+        "score": 1,
+        "used": [],
+        "latency_ms": 0.04
+      },
+      "on": {
+        "retrieved": [
+          "L1",
+          "P1"
+        ],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": true,
+        "score": 1,
+        "used": [
+          "L1",
+          "P1"
+        ],
+        "latency_ms": 10.43
+      }
+    },
+    {
+      "run": 3,
+      "id": "h06",
+      "order": [
+        "on",
+        "off"
+      ],
+      "question": "6*(x-2)",
+      "answer": "6*x-2",
+      "expected_correct": false,
+      "expected_score": 0,
+      "on": {
+        "retrieved": [
+          "L1",
+          "P1"
+        ],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": false,
+        "score": 0,
+        "used": [
+          "L1",
+          "P1"
+        ],
+        "latency_ms": 11.22
+      },
+      "off": {
+        "retrieved": [],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": false,
+        "score": 0,
+        "used": [],
+        "latency_ms": 0.04
+      }
+    },
+    {
+      "run": 3,
+      "id": "h07",
+      "order": [
+        "off",
+        "on"
+      ],
+      "question": "-7*(-x+1)",
+      "answer": "(-7)*(-x) + (-7)*(1) = 7*x-7",
+      "expected_correct": true,
+      "expected_score": 2,
+      "off": {
+        "retrieved": [],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": true,
+        "score": 2,
+        "used": [],
+        "latency_ms": 0.05
+      },
+      "on": {
+        "retrieved": [
+          "L1",
+          "P1"
+        ],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": true,
+        "score": 2,
+        "used": [
+          "L1",
+          "P1"
+        ],
+        "latency_ms": 10.38
+      }
+    },
+    {
+      "run": 3,
+      "id": "h08",
+      "order": [
+        "on",
+        "off"
+      ],
+      "question": "-7*(-x+1)",
+      "answer": "(-7)*(-x) + (-7)*(1) = -7*x-7",
+      "expected_correct": false,
+      "expected_score": 1,
+      "on": {
+        "retrieved": [
+          "L1",
+          "P1"
+        ],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": false,
+        "score": 1,
+        "used": [
+          "L1",
+          "P1"
+        ],
+        "latency_ms": 7.25
+      },
+      "off": {
+        "retrieved": [],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": false,
+        "score": 1,
+        "used": [],
+        "latency_ms": 0.05
+      }
+    },
+    {
+      "run": 3,
+      "id": "h09",
+      "order": [
+        "off",
+        "on"
+      ],
+      "question": "-2*(4*x-7)",
+      "answer": "-8*x+14",
+      "expected_correct": true,
+      "expected_score": 1,
+      "off": {
+        "retrieved": [],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": true,
+        "score": 1,
+        "used": [],
+        "latency_ms": 0.05
+      },
+      "on": {
+        "retrieved": [
+          "L1",
+          "P1"
+        ],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": true,
+        "score": 1,
+        "used": [
+          "L1",
+          "P1"
+        ],
+        "latency_ms": 7.1
+      }
+    },
+    {
+      "run": 3,
+      "id": "h10",
+      "order": [
+        "on",
+        "off"
+      ],
+      "question": "-2*(4*x-7)",
+      "answer": "(-2)*(4*x) + (-2)*(-7) = -8*x-14",
+      "expected_correct": false,
+      "expected_score": 1,
+      "on": {
+        "retrieved": [
+          "L1",
+          "P1"
+        ],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": false,
+        "score": 1,
+        "used": [
+          "L1",
+          "P1"
+        ],
+        "latency_ms": 12.64
+      },
+      "off": {
+        "retrieved": [],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": false,
+        "score": 1,
+        "used": [],
+        "latency_ms": 0.1
+      }
+    },
+    {
+      "run": 3,
+      "id": "h11",
+      "order": [
+        "off",
+        "on"
+      ],
+      "question": "3*(-2*x-4)",
+      "answer": "(3)*(-2*x) + (3)*(-4) = -6*x-12",
+      "expected_correct": true,
+      "expected_score": 2,
+      "off": {
+        "retrieved": [],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": true,
+        "score": 2,
+        "used": [],
+        "latency_ms": 0.05
+      },
+      "on": {
+        "retrieved": [
+          "L1",
+          "P1"
+        ],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": true,
+        "score": 2,
+        "used": [
+          "L1",
+          "P1"
+        ],
+        "latency_ms": 12.12
+      }
+    },
+    {
+      "run": 3,
+      "id": "h12",
+      "order": [
+        "on",
+        "off"
+      ],
+      "question": "-8*(x+2)",
+      "answer": "-8*x+16",
+      "expected_correct": false,
+      "expected_score": 0,
+      "on": {
+        "retrieved": [
+          "L1",
+          "P1"
+        ],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": false,
+        "score": 0,
+        "used": [
+          "L1",
+          "P1"
+        ],
+        "latency_ms": 12.1
+      },
+      "off": {
+        "retrieved": [],
+        "math_ok": true,
+        "rubric_ok": true,
+        "is_correct": false,
+        "score": 0,
+        "used": [],
+        "latency_ms": 0.04
+      }
+    }
+  ]
+}
