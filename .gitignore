@@ -1,0 +1,33 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# test and tool caches
+.pytest_cache/
+.coverage
+htmlcov/
+
+# logs, editors, OS
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# archives
+*.zip
+
+# Local trials and development
+results/
+app/evaluation/results.json
+node_modules/
+.ruff_cache/
+*.pem
+*.key
